@@ -1,0 +1,8 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "agentic_rag": "./src/tp_agentic_ai/agentic_rag.py:graph",
+    "sav_orchestrator": "./src/tp_agentic_ai/sav_graph.py:graph"
+  },
+  "env": ".env"
+}

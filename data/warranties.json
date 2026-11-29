@@ -1,0 +1,14 @@
+{
+  "PX200-0042": {
+    "product": "Imprimante PX-200",
+    "purchase_date": "2025-06-15",
+    "warranty_end": "2027-06-14",
+    "status": "active"
+  },
+  "TVX100-0007": {
+    "product": "Televiseur TV-X100",
+    "purchase_date": "2022-02-10",
+    "warranty_end": "2024-02-09",
+    "status": "expired"
+  }
+}

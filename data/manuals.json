@@ -1,0 +1,26 @@
+[
+  {
+    "id": "px200-voyant",
+    "product": "PX-200",
+    "page": 42,
+    "figure": "Fig. 7.3",
+    "image_refs": ["img_px200_01"],
+    "text": "Sur l'imprimante PX-200, le pictogramme en forme de goutte et le voyant orange clignotant indiquent un niveau d'encre tres faible ou une cartouche mal enclenchee. Retirez puis reinstallez la cartouche. Si le voyant persiste, remplacez-la."
+  },
+  {
+    "id": "px200-papier",
+    "product": "PX-200",
+    "page": 47,
+    "figure": "Fig. 8.1",
+    "image_refs": ["img_px200_02"],
+    "text": "Un voyant rouge fixe accompagne d'un pictogramme de feuille signifie qu'un bourrage papier est detecte. Eteignez l'appareil, ouvrez le capot arriere et retirez doucement la feuille dans le sens du chemin papier."
+  },
+  {
+    "id": "tv-x100-ecran",
+    "product": "TV-X100",
+    "page": 18,
+    "figure": "Fig. 3.4",
+    "image_refs": ["img_tvx100_01"],
+    "text": "Si le televiseur TV-X100 affiche un ecran noir mais que le temoin d'alimentation reste vert, debranchez-le pendant 60 secondes, verifiez la source HDMI puis relancez le diagnostic d'image depuis Parametres > Assistance."
+  }
+]

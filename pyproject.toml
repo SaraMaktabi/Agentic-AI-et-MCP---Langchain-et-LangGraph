@@ -1,7 +1,53 @@
 [project]
 name = "agentic-ai-et-mcp-langchain-et-langgraph"
 version = "0.1.0"
-description = "Add your description here"
+description = "TP Agentic AI : LangChain, LangGraph, MCP et application SAV"
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "ddgs",
+    "faiss-cpu",
+    "fastmcp",
+    "ipykernel>=7.4.0",
+    "ipython",
+    "langchain",
+    "langchain-community",
+    "langchain-core",
+    "langchain-experimental",
+    "langchain-openai",
+    "langchain-tavily",
+    "langgraph",
+    "langgraph-checkpoint-postgres",
+    "pydantic",
+    "psycopg[binary]",
+    "python-dotenv",
+    "streamlit",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tp_agentic_ai"]
+
+[project.scripts]
+tp-agent = "tp_agentic_ai.langchain_demo:main"
+tp-mcp-server = "tp_agentic_ai.mcp_server:main"
+tp-sav = "tp_agentic_ai.sav_graph:main"
+
+[dependency-groups]
+dev = [
+    "langgraph-cli[inmem]",
+    "pytest",
+    "ruff",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+extend-exclude = ["*.ipynb"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
