@@ -69,8 +69,6 @@ Middlewares démontrés :
 - `PIIMiddleware` masque les cartes bancaires et expurge les courriels;
 - `HumanInTheLoopMiddleware` interrompt `enregistrer_note` avant son exécution.
 
-Le mode CLI désactive volontairement HITL pour rester non interactif. `build_agent()` l'active par
-défaut; une application peut reprendre l'exécution avec `Command(resume=...)`.
 
 ## 3. LangGraph, RAG et Streamlit
 
